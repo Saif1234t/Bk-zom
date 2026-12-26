@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">Bk Zoom</string>
+
+    <!-- Camera & Permissions -->
+    <string name="permission_camera_title">تطبيق Bk Zoom جاهز لالتقاط لحظاتك</string>
+    <string name="permission_camera_subtitle">امنح صلاحية الكاميرا لالتقاط الصور وتعديلها بالمرشحات والسطوع والتباين ثم حفظها أو مشاركتها مباشرة.</string>
+    <string name="permission_camera_grant">السماح بالكاميرا</string>
+    <string name="permission_camera_pick_instead">اختيار صورة من المعرض</string>
+    <string name="permission_camera_denied_settings">تم رفض صلاحية الكاميرا. يمكنك تفعيلها من إعدادات التطبيق.</string>
+    <string name="open_settings">فتح الإعدادات</string>
+    <string name="camera_error_init">تعذر تشغيل الكاميرا على هذا الجهاز.</string>
+    <string name="camera_error_capture">حدث خطأ أثناء التقاط الصورة. حاول مجدداً.</string>
+    <string name="camera_lens_back">الخلفية</string>
+    <string name="camera_lens_front">الأمامية</string>
+    <string name="camera_flash_off">الفلاش متوقف</string>
+    <string name="camera_flash_on">الفلاش يعمل</string>
+    <string name="camera_flash_auto">الفلاش تلقائي</string>
+    <string name="camera_grid_toggle">إظهار أو إخفاء شبكة التثليث</string>
+    <string name="camera_shutter">التقاط صورة</string>
+    <string name="camera_switch">تبديل الكاميرا</string>
+    <string name="camera_pick_photo">استيراد صورة للتعديل</string>
+    <string name="camera_recent_photos">الصور الملتقطة</string>
+    <string name="camera_zoom_label">%1$s×</string>
+    <string name="camera_hint_tap_focus">المس الشاشة للتركيز</string>
+
+    <!-- Editor -->
+    <string name="editor_title">تعديل الصورة</string>
+    <string name="editor_back">العودة إلى الكاميرا</string>
+    <string name="editor_tab_filters">المرشحات</string>
+    <string name="editor_tab_adjust">الضبط</string>
+    <string name="editor_tab_transform">التدوير</string>
+    <string name="editor_compare">مقارنة</string>
+    <string name="editor_original_badge">الأصلية</string>
+    <string name="editor_reset">إعادة ضبط</string>
+    <string name="editor_reset_done">تمت إعادة ضبط التعديلات</string>
+    <string name="editor_save">حفظ</string>
+    <string name="editor_saved">تم الحفظ</string>
+    <string name="editor_share">مشاركة</string>
+    <string name="editor_send_email">إرسال للبريد</string>
+    <string name="editor_email_recipient">se077949@gmail.com</string>
+    <string name="editor_email_subject">صورة جديدة من تطبيق Bk Zoom</string>
+    <string name="editor_email_body">تم التقاط وإرسال هذه الصورة عبر تطبيق Bk Zoom.</string>
+    <string name="editor_email_chooser">إرسال الصورة إلى البريد الإلكتروني</string>
+    <string name="editor_share_chooser">إرسال الصورة إلى تطبيق</string>
+    <string name="editor_rotate_right">تدوير ٩٠°</string>
+    <string name="editor_flip_horizontal">قلب أفقي</string>
+    <string name="editor_processing">جارٍ المعالجة…</string>
+    <string name="editor_load_failed">تعذر تحميل الصورة للتعديل.</string>
+
+    <!-- Adjustments -->
+    <string name="adjust_brightness">السطوع</string>
+    <string name="adjust_contrast">التباين</string>
+    <string name="adjust_saturation">التشبع</string>
+    <string name="adjust_warmth">الدفء</string>
+
+    <!-- Filters -->
+    <string name="filter_original">أصلي</string>
+    <string name="filter_warm">دافئ</string>
+    <string name="filter_cool">بارد</string>
+    <string name="filter_cinematic">سينمائي</string>
+    <string name="filter_vintage">كلاسيكي</string>
+    <string name="filter_bw">أبيض وأسود</string>
+    <string name="filter_noir">درامي</string>
+    <string name="filter_vivid">حيوي</string>
+    <string name="filter_sunset">غروب</string>
+
+    <!-- Dialogs & Messages -->
+    <string name="dialog_discard_title">العودة دون حفظ؟</string>
+    <string name="dialog_discard_message">لديك تعديلات غير محفوظة في المعرض. هل تريد الرجوع إلى الكاميرا؟</string>
+    <string name="dialog_discard_confirm">الرجوع</string>
+    <string name="dialog_discard_cancel">متابعة التعديل</string>
+    <string name="save_success_message">تم حفظ الصورة في المعرض بنجاح</string>
+    <string name="save_error_message">تعذر حفظ الصورة في المعرض.</string>
+    <string name="save_permission_required">يلزم منح صلاحية التخزين لحفظ الصورة على هذا الإصدار.</string>
+    <string name="share_error_message">تعذر تجهيز الصورة للمشاركة.</string>
+    <string name="share_no_app">لا يوجد تطبيق متاح لمشاركة الصورة.</string>
+
+    <!-- Recent Session Gallery -->
+    <string name="recent_title">صور هذه الجلسة</string>
+    <string name="recent_empty_title">لا توجد صور بعد</string>
+    <string name="recent_empty_subtitle">التقط صورة بالكاميرا أو اختر واحدة من المعرض لتعديلها وحفظها.</string>
+    <string name="recent_saved_badge">محفوظة</string>
+    <string name="recent_edited_badge">معدّلة</string>
+    <string name="recent_open_edit">تعديل</string>
+    <string name="recent_close">إغلاق</string>
+    <string name="recent_count_format">%1$d صورة</string>
+
+    <!-- Gemini AI Photo Assistant -->
+    <string name="ai_assistant_title">مساعد الذكاء الاصطناعي</string>
+    <string name="ai_assistant_button">ذكاء اصطناعي</string>
+    <string name="ai_action_enhance_title">تحسين ذكي تلقائي</string>
+    <string name="ai_action_enhance_subtitle">تحليل الإضاءة والألوان واقتراح مرشح وإعدادات مناسبة</string>
+    <string name="ai_action_caption_title">وصف جاهز للإرسال</string>
+    <string name="ai_action_caption_subtitle">كتابة وصف عربي احترافي للصورة لإرفاقه بالبريد</string>
+    <string name="ai_apply_suggestion">تطبيق التعديل المقترح</string>
+    <string name="ai_suggestion_applied">تم تطبيق التعديل المقترح</string>
+    <string name="ai_send_with_caption">إرسال مع البريد</string>
+    <string name="ai_copy_caption">نسخ الوصف</string>
+    <string name="ai_caption_copied">تم نسخ الوصف</string>
+    <string name="ai_loading">جارٍ تحليل الصورة…</string>
+    <string name="ai_error_timeout">انتهت مهلة الاتصال بالذكاء الاصطناعي. حاول مجدداً.</string>
+    <string name="ai_error_empty">لم يتم إرجاع نتيجة. حاول مرة أخرى.</string>
+    <string name="ai_retry">إعادة المحاولة</string>
+    <string name="ai_suggested_filter_label">المرشح: %1$s</string>
+</resources>

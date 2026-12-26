@@ -1,0 +1,6 @@
+{
+  "name": "Bk Zoom",
+  "description": "تطبيق كاميرا لالتقاط الصور وتعديلها بالمرشحات والسطوع والتباين مع الحفظ في المعرض والمشاركة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
